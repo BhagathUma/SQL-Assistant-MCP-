@@ -1,0 +1,42 @@
+# Virtual Environment
+venv/
+env/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# SQLite Database
+*.db
+*.sqlite3
+
+# Streamlit
+.streamlit/
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Build Files
+build/
+dist/
+
+# Python Packaging
+*.egg-info/
+
+# Temporary Files
+temp/
+tmp/
